@@ -19,7 +19,7 @@
     "@supabase/supabase-js": "^2.101.1",
     "@vercel/analytics": "^2.0.1",
     "howler": "^2.2.4",
-    "lucide-react": "^1.7.0",
+    "lucide-react": "^1.8.0",
     "next": "16.2.2",
     "postprocessing": "^6.39.0",
     "react": "19.2.4",
